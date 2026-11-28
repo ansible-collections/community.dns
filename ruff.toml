@@ -15,6 +15,7 @@ ignore = [
     "E402",  # Module level import not at top of file
     "F401",  # Unused import (ruff check doesn't notice type comments apparently)
     "FLY002",  # Use f-string
+    "SIM102",  # Combine 'if' statements using 'and'
     "SIM105",  # suppressible-exception
     "SIM117",  # Combine multiple 'with' statements
 ]
