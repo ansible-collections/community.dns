@@ -1425,3 +1425,12 @@ releases:
       - 4.3.1.yml
       - update-psl.yml
     release_date: '2026-11-01'
+  4.3.2:
+    changes:
+      bugfixes:
+        - Update Public Suffix List.
+      release_summary: Maintenance release with updated PSL.
+    fragments:
+      - 4.3.2.yml
+      - update-psl.yml
+    release_date: '2026-11-30'
