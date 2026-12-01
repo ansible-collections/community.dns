@@ -11271,6 +11271,10 @@ ltd.ua
 a2hosted.com
 cpserver.com
 
+// Abasthan : https://abasthan.com
+// Submitted by Dibyendu Saha <psl@abasthan.com>
+abasthan.app
+
 // abyme : https://abyme.studio
 // Submitted by Richard Mathieson <psl@abyme.studio>
 abyme.dev
@@ -12469,6 +12473,10 @@ on-aptible.com
 // Submitted by Aki Ueno <admin@aquapal.net>
 f5.si
 
+// Artifen : https://artifen.app
+// Submitted by Artifen <contact@artifen.app>
+artifen.site
+
 // ArvanCloud EdgeCompute
 // Submitted by ArvanCloud CDN <cdn@arvancloud.ir>
 arvanedge.ir
@@ -12634,6 +12642,10 @@ bplaced.de
 square7.de
 bplaced.net
 square7.net
+
+// Brainerce : https://brainerce.com
+// Submitted by Yosef <info@brainerce.com>
+brainerce.app
 
 // Brave : https://brave.com
 // Submitted by Andrea Brancaleoni <abrancaleoni@brave.com>
@@ -13149,6 +13161,11 @@ shop.th
 co.scot
 me.scot
 org.scot
+
+// Draftbit : https://draftbit.com/
+// Submitted by Brian Luerssen <help@draftbit.com>
+draftbit.dev
+draftbit.page
 
 // DrayTek Corp. : https://www.draytek.com/
 // Submitted by Paul Fang <mis@draytek.com>
@@ -13784,6 +13801,10 @@ app.os.stg.fedoraproject.org
 // Submitted by Koen Van Isterdael <k.vanisterdael@fermax.be>
 mydobiss.com
 
+// Ferrite : https://ferrite.cloud
+// Submitted by Ferrite Security <security@ferrite.run>
+ferrite.run
+
 // FH Muenster : https://www.fh-muenster.de
 // Submitted by Robin Naundorf <r.naundorf@fh-muenster.de>
 fh-muenster.io
@@ -13823,6 +13844,10 @@ flutterflow.app
 // Submitted by Kurt Mackey <ops@fly.io>
 sprites.app
 fly.dev
+
+// flypod : https://flypod.dev/
+// Submitted by Sergio Serrano <psl@flypod.dev>
+flypod.page
 
 // FoundryLabs, Inc : https://e2b.dev/
 // Submitted by Jiri Sveceny <security@e2b.dev>
@@ -14747,6 +14772,10 @@ loginline.site
 // Submitted by Heiki Lõhmus <hostmaster@lohmus.me>
 lohmus.me
 
+// Loop32 : https://loop32.com
+// Submitted by Loop32 Ltd <admin@loop32.com>
+*.loop32.app
+
 // Lovable : https://lovable.dev
 // Submitted by Fabian Hedin <security@lovable.dev>
 lovable.app
@@ -15546,6 +15575,10 @@ srv.us
 gh.srv.us
 gl.srv.us
 
+// PDAT s.r.o. : https://www.pdat.cz/
+// Submitted by PDAT <security@pdat.cz>
+pdaspace.cz
+
 // Peplink | Pepwave : http://peplink.com/
 // Submitted by Steve Leung <steveleung@peplink.com>
 mypep.link
@@ -15716,6 +15749,11 @@ ladesk.com
 // Submitted by Raphael Arias <security@qualyhq.com>
 *.qualyhqpartner.com
 *.qualyhqportal.com
+
+// QuantiCX : https://quanticx.com
+// Submitted by Federico Soldani <security@quanticx.com>
+apps.aos.quanticxusercontent.com
+apps.aos.qa.quanticxusercontent.com
 
 // QuickBackend : https://www.quickbackend.com
 // Submitted by Dani Biro <dani@pymet.com>
@@ -16806,6 +16844,11 @@ staging.wordsmithmcpcontent.com
 wpenginepowered.com
 js.wpenginepowered.com
 
+// xclade Inc. : https://www.xclade.com
+// Submitted by xclade Security <security@xclade.com>
+myxclade.com
+api.myxclade.com
+
 // XenonCloud GbR : https://xenoncloud.net
 // Submitted by Julian Uphoff <publicsuffixlist@xenoncloud.net>
 *.xenonconnect.de
@@ -16884,6 +16927,10 @@ bss.design
 basicserver.io
 virtualserver.io
 enterprisecloud.nu
+
+// Zite : https://zite.com
+// Submitted by Zite Team <security@zite.com>
+zite.so
 
 // Zone.ID: https://zone.id
 // Submitted by Gx1.org <security@gx1.org>
