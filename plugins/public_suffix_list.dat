@@ -13011,6 +13011,10 @@ feste-ip.net
 knx-server.net
 static-access.net
 
+// Cosmic Rocks Ltd. : https://merka.space
+// Submitted by Cosmic Rocks Security <security@merka.space>
+merka.space
+
 // Craft Docs Ltd : https://www.craft.do/
 // Submitted by Zsombor Fuszenecker <security@craft.do>
 craft.me
@@ -13021,6 +13025,7 @@ realm.cz
 
 // Crescendo Lab : https://agentlab.cresclab.com/
 // Submitted by Crescendo Lab Security <security@agentlab.run>
+hosting.agentlab.page
 hosting.agentlab.run
 
 // CTFd : https://ctfd.io/
@@ -14783,6 +14788,10 @@ kiloapps.io
 kinghost.net
 uni5.net
 
+// Kleap Technologies SA : https://kleap.co
+// Submitted by Eliott Dupuy <security@kleap.io>
+kleap.io
+
 // Kliv : https://kliv.dev
 // Submitted by Anders Olsson <security@kliv.dev>
 kliv.site
@@ -15036,6 +15045,10 @@ hb.cldmail.ru
 // Submitted by Bob Gordon <public-suffix-list@mailerlite.com>
 mailerpage.io
 subscribepage.io
+
+// MAJORISO Inc. : https://www.majoriso.com/
+// Submitted by MAJORISO Security <security@onmajoriso.com>
+onmajoriso.com
 
 // MathWorks : https://www.mathworks.com/
 // Submitted by Emily Reed <psl-maintainers@groups.mathworks.com>
@@ -15696,9 +15709,11 @@ opencraft.hosting
 
 // OpenHost : https://registry.openhost.uk
 // Submitted by OpenHost Registry Team <support@openhost.uk>
+co.cv
 16-b.it
 32-b.it
 64-b.it
+pride.moe
 
 // OpenResearch GmbH : https://openresearch.com/
 // Submitted by Philipp Schmid <ops@openresearch.com>
@@ -15865,6 +15880,10 @@ httpbin.org
 // prequalifyme.today : https://prequalifyme.today
 // Submitted by DeepakTiwari deepak@ivylead.io
 prequalifyme.today
+
+// PreviewShip : https://previewship.com
+// Submitted by PreviewShip Security <security@previewship.net>
+previewship.net
 
 // prgmr.com : https://prgmr.com/
 // Submitted by Sarah Newman <owner@prgmr.com>
@@ -16313,10 +16332,6 @@ schokokeks.net
 gov.scot
 service.gov.scot
 mygov.scot
-
-// Scry Security : http://www.scrysec.com
-// Submitted by Shante Adam <shante@skyhat.io>
-scrysec.com
 
 // Scrypted : https://scrypted.app
 // Submitted by Koushik Dutta <public-suffix-list@scrypted.app>
